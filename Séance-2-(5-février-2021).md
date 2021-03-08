@@ -12,7 +12,7 @@ Récupération de l'ensemble des données via l'API, création d'une arborescenc
 Premières phases de réflexions du modèle d'analyse
 
 
-# Session of 5 Febuary 2020 (en)
+# Session of 5 Febuary 2021 (en)
 
 
 **Objective of the session** 
