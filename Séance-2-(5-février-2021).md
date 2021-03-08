@@ -1,4 +1,4 @@
-# Séance du 1 février 2021 (fr)
+# Séance du 5 février 2021 (fr)
 
 **Objectif de la séance** 
 
@@ -12,7 +12,7 @@ Récupération de l'ensemble des données via l'API, création d'une arborescenc
 Premières phases de réflexions du modèle d'analyse
 
 
-# Session of 1 Febuary 2020 (en)
+# Session of 5 Febuary 2020 (en)
 
 
 **Objective of the session** 
