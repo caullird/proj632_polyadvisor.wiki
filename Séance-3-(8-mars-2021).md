@@ -1,4 +1,4 @@
-# Séance du 8 mars 2021 (en)
+# Séance du 8 mars 2021 (fr)
 
 **Objectif de la séance** 
 
@@ -14,7 +14,7 @@ Changement de l'arborescence + convention de nommage des fichiers
 Analyse des sentiments toujours en cours + Analyse du nuage de point à terminé 
 Création de la template JSON en cours 
 
-# Session of 8 March 2021 (fr)
+# Session of 8 March 2021 (en)
 
 **Objective of the session** 
 
