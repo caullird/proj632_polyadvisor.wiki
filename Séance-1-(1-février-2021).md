@@ -13,7 +13,7 @@ Constitution des équipes, recherche et analyse des sujets, recherches sur les p
 Création du Trello et du GitHub, création des différentes branches de développement 
 
 
-# Session of 1 Febuary 2020 (en)
+# Session of 1 February 2020 (en)
 
 
 **Objective of the session** 
